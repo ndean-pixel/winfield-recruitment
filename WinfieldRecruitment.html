@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Winfield City Schools | Recruiting and Retaining Excellence</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta
+    name="description"
+    content="Winfield City Schools recruitment page highlighting hiring, mentoring, professional growth, climate, and benefits."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --black: #000000;
+      --vegas-gold: #c5b358;
+      --bg: #0b0b0f;
+      --card-bg: #111119;
+      --card-alt: #181824;
+      --text-main: #f5f5f7;
+      --text-muted: #a3a3b3;
+      --accent-soft: #262636;
+      --border-subtle: rgba(255, 255, 255, 0.05);
+      --shadow-soft: 0 20px 40px rgba(0, 0, 0, 0.45);
+      --radius-lg: 18px;
+      --radius-pill: 999px;
+      --transition-fast: 0.2s ease-out;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #181824 0, #050509 52%, #010103 100%);
+      color: var(--text-main);
+      scroll-behavior: smooth;
+    }
+
+    body {
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    /* Layout */
+    .page-wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 18px 18px 48px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(18px);
+      background: linear-gradient(
+        to bottom,
+        rgba(5, 5, 9, 0.96),
+        rgba(5, 5, 9, 0.88),
+        transparent
+      );
+    }
+
+    .nav {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 10px 18px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-circle {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 20%, #fef6d2, #c5b358);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 18px;
+      color: var(--black);
+      box-shadow: 0 0 0 2px rgba(197, 179, 88, 0.6);
+    }
+
+    .nav-title {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .nav-title span:first-child {
+      font-size: 13px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .nav-title span:last-child {
+      font-size: 16px;
+      font-weight: 600;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .nav-links a {
+      padding: 6px 10px;
+      border-radius: 999px;
+      transition: background var(--transition-fast), color var(--transition-fast),
+        transform var(--transition-fast);
+    }
+
+    .nav-links a:hover {
+      background: rgba(197, 179, 88, 0.09);
+      color: var(--text-main);
+      transform: translateY(-1px);
+    }
+
+    .nav-cta {
+      padding: 8px 16px;
+      border-radius: var(--radius-pill);
+      border: 1px solid rgba(197, 179, 88, 0.8);
+      background: radial-gradient(circle at 0 0, #fef6d2 0, #c5b358 25%, #7a6734 100%);
+      color: var(--black);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      box-shadow: var(--shadow-soft);
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+      white-space: nowrap;
+    }
+
+    .nav-cta:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 16px 32px rgba(0, 0, 0, 0.6);
+    }
+
+    /* Hero */
+    .hero {
+      margin-top: 18px;
+      padding: 28px 18px 12px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      gap: 28px;
+      align-items: center;
+    }
+
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+      background: rgba(197, 179, 88, 0.08);
+      border: 1px solid rgba(197, 179, 88, 0.25);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    .hero-tag-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #63ff91;
+      box-shadow: 0 0 12px rgba(99, 255, 145, 0.75);
+    }
+
+    .hero-title {
+      font-size: clamp(28px, 4vw, 34px);
+      line-height: 1.2;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .hero-title span {
+      color: var(--vegas-gold);
+    }
+
+    .hero-subtitle {
+      font-size: 14px;
+      color: var(--text-muted);
+      max-width: 520px;
+      margin-bottom: 18px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .btn-primary {
+      padding: 10px 20px;
+      border-radius: var(--radius-pill);
+      font-size: 13px;
+      font-weight: 600;
+      border: 0;
+      cursor: pointer;
+      background: radial-gradient(circle at 0 0, #fef6d2 0, #c5b358 15%, #7a6734 100%);
+      color: var(--black);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      box-shadow: var(--shadow-soft);
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 18px 35px rgba(0, 0, 0, 0.7);
+    }
+
+    .btn-ghost {
+      padding: 10px 16px;
+      border-radius: var(--radius-pill);
+      font-size: 13px;
+      border: 1px solid var(--border-subtle);
+      background: rgba(18, 18, 26, 0.9);
+      color: var(--text-muted);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      transition: background var(--transition-fast), border-color var(--transition-fast),
+        transform var(--transition-fast), color var(--transition-fast);
+    }
+
+    .btn-ghost:hover {
+      background: rgba(38, 38, 54, 0.9);
+      border-color: rgba(197, 179, 88, 0.7);
+      color: var(--text-main);
+      transform: translateY(-1px);
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .hero-meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .hero-meta-pill {
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      background: rgba(30, 30, 44, 0.9);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .hero-right {
+      border-radius: 26px;
+      background: radial-gradient(circle at top left, #3b3b4f, #050509 55%, #000000 100%);
+      padding: 18px 16px;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(255, 255, 255, 0.04);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-right-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      font-size: 12px;
+    }
+
+    .hero-right-header span:first-child {
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .badge-outline {
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      border: 1px solid rgba(197, 179, 88, 0.4);
+      font-size: 11px;
+      color: var(--vegas-gold);
+      background: rgba(5, 5, 9, 0.8);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      gap: 12px;
+    }
+
+    .hero-card {
+      border-radius: 18px;
+      padding: 10px 12px;
+      background: rgba(12, 12, 20, 0.9);
+      border: 1px solid var(--border-subtle);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 12px;
+    }
+
+    .hero-card-title {
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .hero-card-body {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .hero-stat {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 11px;
+      margin-top: 8px;
+    }
+
+    .hero-stat-value {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--vegas-gold);
+    }
+
+    .hero-tagline {
+      margin-top: 10px;
+      padding: 8px 10px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.02);
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    /* Sections */
+    section {
+      margin-top: 40px;
+      padding: 0 18px;
+    }
+
+    .section-header {
+      margin-bottom: 18px;
+    }
+
+    .section-kicker {
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .section-title {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .section-title span {
+      color: var(--vegas-gold);
+    }
+
+    .section-subtitle {
+      font-size: 13px;
+      color: var(--text-muted);
+      max-width: 620px;
+    }
+
+    .grid-3 {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .grid-2 {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .card {
+      border-radius: var(--radius-lg);
+      padding: 14px 14px 12px;
+      background: var(--card-bg);
+      border: 1px solid var(--border-subtle);
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.4);
+    }
+
+    .card-alt {
+      background: var(--card-alt);
+    }
+
+    .card-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .card-title {
+      font-size: 15px;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .card-body {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    .card-list {
+      list-style: none;
+      font-size: 12px;
+      color: var(--text-muted);
+      padding-left: 0;
+    }
+
+    .card-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 6px;
+      margin-bottom: 4px;
+    }
+
+    .card-bullet {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      margin-top: 6px;
+      background: radial-gradient(circle at 0 0, #fef6d2, #c5b358);
+      flex-shrink: 0;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 11px;
+      margin-top: 4px;
+    }
+
+    .pill {
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .highlight {
+      color: var(--vegas-gold);
+      font-weight: 500;
+    }
+
+    /* Callout & CTA */
+    .cta-section {
+      margin-top: 40px;
+      padding: 24px 18px 22px;
+    }
+
+    .cta-box {
+      border-radius: 24px;
+      padding: 20px 18px;
+      background: radial-gradient(circle at top left, #3b3b4f, #050509 55%, #000000 100%);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      box-shadow: var(--shadow-soft);
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(0, 1.1fr);
+      gap: 18px;
+      align-items: center;
+    }
+
+    .cta-title {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .cta-subtitle {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+      max-width: 520px;
+    }
+
+    .cta-meta {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .contact-card {
+      border-radius: 16px;
+      padding: 12px 14px;
+      background: rgba(12, 12, 20, 0.9);
+      border: 1px solid rgba(197, 179, 88, 0.35);
+      font-size: 12px;
+    }
+
+    .contact-title {
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 4px;
+      color: var(--vegas-gold);
+    }
+
+    .contact-item {
+      margin-bottom: 2px;
+    }
+
+    /* Footer */
+    footer {
+      padding: 24px 18px 8px;
+      font-size: 11px;
+      color: var(--text-muted);
+      border-top: 1px solid rgba(255, 255, 255, 0.03);
+      margin-top: 32px;
+    }
+
+    .footer-top {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+
+    .footer-tagline {
+      font-size: 11px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .footer-links a {
+      padding: 2px 6px;
+      border-radius: 999px;
+      transition: background var(--transition-fast), color var(--transition-fast);
+    }
+
+    .footer-links a:hover {
+      background: rgba(197, 179, 88, 0.1);
+      color: var(--text-main);
+    }
+
+    .footer-bottom {
+      font-size: 10px;
+      color: #77778a;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .hero-right {
+        order: -1;
+      }
+
+      .grid-3 {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .grid-2 {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .cta-box {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .nav-links {
+        display: none;
+      }
+
+      .hero {
+        padding-top: 20px;
+      }
+
+      section {
+        padding-inline: 10px;
+      }
+
+      .page-wrap {
+        padding-inline: 10px;
+      }
+
+      .nav {
+        padding-inline: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <div class="nav-left">
+        <div class="logo-circle">W</div>
+        <div class="nav-title">
+          <span>Winfield City Schools</span>
+          <span>Tradition of Excellence</span>
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="#recruitment">Recruitment</a>
+        <a href="#mentoring">Mentoring</a>
+        <a href="#growth">Evaluation</a>
+        <a href="#learning">PD & Learning</a>
+        <a href="#climate">Climate</a>
+        <a href="#benefits">Benefits</a>
+        <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+          Apply to Teach
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-wrap">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="hero-left">
+        <div class="hero-tag">
+          <div class="hero-tag-dot"></div>
+          Now recruiting outstanding educators
+        </div>
+        <h1 class="hero-title">
+          Join the <span>Tradition of Excellence</span> at Winfield City Schools.
+        </h1>
+        <p class="hero-subtitle">
+          We recruit, support, and retain teachers who change students’ lives. Explore how we
+          hire with purpose, mentor with care, and invest in your professional and personal
+          growth.
+        </p>
+        <div class="hero-actions">
+          <button class="btn-primary" onclick="document.getElementById('recruitment').scrollIntoView({behavior:'smooth'})">
+            Explore Opportunities
+          </button>
+          <button class="btn-ghost" onclick="document.getElementById('learning').scrollIntoView({behavior:'smooth'})">
+            View Growth &amp; PD Pathways
+          </button>
+        </div>
+        <div class="hero-meta">
+          <span class="hero-meta-pill">Student-centered leadership</span>
+          <span>•</span>
+          <span>Supportive mentoring and PLCs</span>
+          <span>•</span>
+          <span>Community with small-town pride</span>
+        </div>
+      </div>
+      <aside class="hero-right" aria-label="Teacher experience snapshot">
+        <div class="hero-right-header">
+          <span>Teacher Experience</span>
+          <span class="badge-outline">From day one to year ten</span>
+        </div>
+        <div class="hero-grid">
+          <div class="hero-card">
+            <div class="hero-card-title">Recruitment & Selection</div>
+            <div class="hero-card-body">
+              Mission-driven hiring through the Alabama State Department of Education HireTrue portal and
+              intentional, panel-based interviews.
+            </div>
+            <div class="hero-stat">
+              <span>Focus on fit &amp; support</span>
+              <span class="hero-stat-value">100%</span>
+            </div>
+          </div>
+          <div class="hero-card">
+            <div class="hero-card-title">Support & Mentoring</div>
+            <div class="hero-card-body">
+              Structured mentoring, PLC collaboration, and coaching for every new teacher in
+              their first critical years.
+            </div>
+            <div class="hero-stat">
+              <span>New teachers paired with a mentor</span>
+              <span class="hero-stat-value">1 : 1</span>
+            </div>
+          </div>
+          <div class="hero-card hero-card-wide">
+            <div class="hero-card-title">Growth & Wellness</div>
+            <div class="hero-card-body">
+              Professional development, recognition, and a collegial climate that values both
+              excellence and balance.
+            </div>
+            <div class="hero-stat">
+              <span>Committed to teacher growth</span>
+              <span class="hero-stat-value">Always</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-tagline">
+          “We don’t just hire teachers. We invest in professionals, partners, and role models
+          for our students and community.”
+        </div>
+      </aside>
+    </section>
+
+    <!-- Recruitment & Selection -->
+    <section id="recruitment">
+      <div class="section-header">
+        <div class="section-kicker">Recruitment & Selection</div>
+        <h2 class="section-title">
+          Bringing in educators who match our <span>mission, values, and students</span>.
+        </h2>
+        <p class="section-subtitle">
+          Our hiring process is designed to find professionals who are not only highly
+          qualified, but also deeply committed to the students and community of Winfield City
+          Schools.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-label">ASIL 6.1</div>
+          <h3 class="card-title">Mission-driven hiring</h3>
+          <p class="card-body">
+            We recruit through the <span class="highlight">HireTrue</span> portal and
+            district networks, focusing on candidates who demonstrate strong content knowledge,
+            effective pedagogy, and a heart for students.
+          </p>
+          <ul class="card-list">
+            <li>
+              <span class="card-bullet"></span>
+              <span>Clear job postings aligned to district priorities.</span>
+            </li>
+            <li>
+              <span class="card-bullet"></span>
+              <span>Reference and certification checks for every hire.</span>
+            </li>
+            <li>
+              <span class="card-bullet"></span>
+              <span>Panel interviews that include school-level leadership.</span>
+            </li>
+          </ul>
+        </article>
+
+        <article class="card card-alt">
+          <div class="card-label">Fair & inclusive processes</div>
+          <h3 class="card-title">Selection with integrity</h3>
+          <p class="card-body">
+            Candidates are evaluated using consistent criteria, structured interview questions,
+            and feedback from multiple stakeholders to ensure a fair, transparent process.
+          </p>
+          <div class="pill-row">
+            <span class="pill">Structured questions</span>
+            <span class="pill">Common rubrics</span>
+            <span class="pill">Multiple perspectives</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-label">Retention focus</div>
+          <h3 class="card-title">Hiring to keep, not just fill</h3>
+          <p class="card-body">
+            We recruit educators who plan to grow with us. Our leadership teams consider
+            long-term fit, school culture, and opportunities for future leadership roles.
+          </p>
+          <ul class="card-list">
+            <li>
+              <span class="card-bullet"></span>
+              <span>Emphasis on collaboration and student-centered mindset.</span>
+            </li>
+            <li>
+              <span class="card-bullet"></span>
+              <span>Support for aspiring leaders within the system.</span>
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Mentoring & Induction -->
+    <section id="mentoring">
+      <div class="section-header">
+        <div class="section-kicker">Mentoring & Induction</div>
+        <h2 class="section-title">
+          Supporting you from your <span>very first day</span> in Winfield.
+        </h2>
+        <p class="section-subtitle">
+          New teachers are never left to figure it out alone. Our mentoring and induction
+          systems are built to provide the support and feedback you need to thrive.
+        </p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-label">ASIL 6.2</div>
+          <h3 class="card-title">Structured mentoring</h3>
+          <p class="card-body">
+            Each new teacher is paired with a trained mentor at their school who provides
+            regular check-ins, classroom support, and guidance on both instruction and school
+            culture.
+          </p>
+          <ul class="card-list">
+            <li>
+              <span class="card-bullet"></span>
+              <span>Dedicated mentor for at least the first year.</span>
+            </li>
+            <li>
+              <span class="card-bullet"></span>
+              <span>Scheduled observation and feedback cycles.</span>
+            </li>
+            <li>
+              <span class="card-bullet"></span>
+              <span>Support with parent communication, grading, and procedures.</span>
+            </li>
+          </ul>
+        </article>
+
+        <article class="card card-alt">
+          <div class="card-label">ASIL 6.3</div>
+          <h3 class="card-title">Induction & onboarding</h3>
+          <p class="card-body">
+            Our induction process includes orientation to district systems, curriculum
+            expectations, technology tools, and classroom management supports so you can start
+            strong.
+          </p>
+          <div class="pill-row">
+            <span class="pill">District orientation</span>
+            <span class="pill">School-level support</span>
+            <span class="pill">Peer collaboration</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Evaluation & Growth -->
+    <section id="growth">
+      <div class="section-header">
+        <div class="section-kicker">Evaluation & Professional Growth</div>
+        <h2 class="section-title">
+          Feedback designed to <span>grow your practice</span>, not just rate it.
+        </h2>
+        <p class="section-subtitle">
+          We view evaluation as a growth journey. Through clear expectations, coaching, and
+          reflective conversations, we help every teacher move forward in their practice.
+        </p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-label">ASIL 6.5</div>
+          <h3 class="card-title">Growth-oriented evaluation</h3>
+          <p class="card-body">
+            Administrators use classroom observations, walk-throughs, and conferences to
+            provide actionable feedback. Together, we set goals that connect directly to
+            student learning.
+          </p>
+          <ul class="card-list">
+            <li>
+              <span class="card-bullet"></span>
+              <span>Clear evaluation rubrics and timelines.</span>
+            </li>
+            <li>
+              <span class="card-bullet"></span>
+              <span>Goal-setting aligned to school and district priorities.</span>
+            </li>
+          </ul>
+        </article>
+
+        <article class="card card-alt">
+          <div class="card-label">Reflective practice</div>
+          <h3 class="card-title">Coaching & support</h3>
+          <p class="card-body">
+            Leaders and mentors partner with teachers to review data, reflect on practice, and
+            celebrate growth, building a culture where feedback is normal and valued.
+          </p>
+          <div class="pill-row">
+            <span class="pill">Coaching conversations</span>
+            <span class="pill">Data reflection</span>
+            <span class="pill">Shared accountability</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Lifelong Learning -->
+    <section id="learning">
+      <div class="section-header">
+        <div class="section-kicker">Lifelong Learning</div>
+        <h2 class="section-title">
+          We invest in your <span>professional growth</span> at every stage.
+        </h2>
+        <p class="section-subtitle">
+          From new teacher support to advanced content training, Winfield City Schools is
+          committed to building strong instructional experts and future leaders.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-label">ASIL 6.6</div>
+          <h3 class="card-title">Professional development</h3>
+          <p class="card-body">
+            Teachers have access to high-quality PD including AMSTI partnerships, data-focused
+            sessions, and content-area training designed to improve instruction.
+          </p>
+          <ul class="card-list">
+            <li>
+              <span class="card-bullet"></span>
+              <span>District PD days with practical, classroom-ready strategies.</span>
+            </li>
+            <li>
+              <span class="card-bullet"></span>
+              <span>Ongoing support with I-Ready, ACAP prep, and intervention models.</span>
+            </li>
+          </ul>
+        </article>
+
+        <article class="card card-alt">
+          <div class="card-label">Leadership pathways</div>
+          <h3 class="card-title">Growing future leaders</h3>
+          <p class="card-body">
+            Aspiring leaders are supported through committee work, mentorship in school
+            improvement, and opportunities to lead initiatives and PLCs.
+          </p>
+          <div class="pill-row">
+            <span class="pill">Committee experience</span>
+            <span class="pill">SIP involvement</span>
+            <span class="pill">Internship opportunities</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-label">Well-rounded support</div>
+          <h3 class="card-title">Whole-teacher development</h3>
+          <p class="card-body">
+            We recognize teachers as people first. Our focus on balance, wellness, and
+            collegial support helps sustain long-term effectiveness.
+          </p>
+          <ul class="card-list">
+            <li>
+              <span class="card-bullet"></span>
+              <span>Supportive leadership with open communication.</span>
+            </li>
+            <li>
+              <span class="card-bullet"></span>
+              <span>Encouragement for healthy boundaries and work-life balance.</span>
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Collegial Climate -->
+    <section id="climate">
+      <div class="section-header">
+        <div class="section-kicker">Collegial Climate</div>
+        <h2 class="section-title">
+          A professional culture built on <span>trust, respect, and teamwork</span>.
+        </h2>
+        <p class="section-subtitle">
+          Our schools are places where teachers collaborate, support one another, and share a
+          unified commitment to doing what is best for students.
+        </p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-label">ASIL 6.8</div>
+          <h3 class="card-title">Nurturing professional community</h3>
+          <p class="card-body">
+            Principals and teacher leaders intentionally build a collegial climate through PLCs,
+            grade-level teams, and cross-department collaboration.
+          </p>
+          <ul class="card-list">
+            <li>
+              <span class="card-bullet"></span>
+              <span>Regular PLC meetings focused on student work and data.</span>
+            </li>
+            <li>
+              <span class="card-bullet"></span>
+              <span>Shared celebrations of student and staff accomplishments.</span>
+            </li>
+          </ul>
+        </article>
+
+        <article class="card card-alt">
+          <div class="card-label">Culture of respect</div>
+          <h3 class="card-title">We’re in this together</h3>
+          <p class="card-body">
+            Teachers, staff, and administrators approach challenges as a team, modeling
+            respect, professionalism, and problem-solving for students.
+          </p>
+          <div class="pill-row">
+            <span class="pill">Shared purpose</span>
+            <span class="pill">Positive relationships</span>
+            <span class="pill">Student-centered decisions</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Benefits & Retention -->
+    <section id="benefits">
+      <div class="section-header">
+        <div class="section-kicker">Benefits & Retention</div>
+        <h2 class="section-title">
+          An excellent benefits package to <span>support your life and career</span>.
+        </h2>
+        <p class="section-subtitle">
+          We value the whole educator—professionally and personally. Our benefits and supports
+          are designed to help you build a sustainable, rewarding career in Winfield.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-label">ASIL 6.9</div>
+          <h3 class="card-title">Competitive compensation</h3>
+          <p class="card-body">
+            Winfield City Schools offers competitive salary schedules, state retirement, and
+            comprehensive benefits through the Alabama education system.
+          </p>
+          <ul class="card-list">
+            <li>
+              <span class="card-bullet"></span>
+              <span>Salary aligned with state and regional scales.</span>
+            </li>
+            <li>
+              <span class="card-bullet"></span>
+              <span>State retirement and health benefits.</span>
+            </li>
+          </ul>
+        </article>
+
+        <article class="card card-alt">
+          <div class="card-label">Work-life balance</div>
+          <h3 class="card-title">Support beyond the classroom</h3>
+          <p class="card-body">
+            A small, close-knit community, supportive families, and reasonable class sizes help
+            make Winfield a place where teachers can thrive.
+          </p>
+          <div class="pill-row">
+            <span class="pill">Small-town community</span>
+            <span class="pill">Strong parent support</span>
+            <span class="pill">Student pride</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-label">Staying power</div>
+          <h3 class="card-title">A place to build your career</h3>
+          <p class="card-body">
+            Our goal is to retain talented educators by investing in professional growth,
+            leadership pathways, and a culture where teachers feel seen and supported.
+          </p>
+          <ul class="card-list">
+            <li>
+              <span class="card-bullet"></span>
+              <span>Opportunities to lead initiatives and teams.</span>
+            </li>
+            <li>
+              <span class="card-bullet"></span>
+              <span>Recognition of excellence and contributions.</span>
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section" id="contact">
+      <div class="cta-box">
+        <div>
+          <h2 class="cta-title">Ready to join the Winfield family?</h2>
+          <p class="cta-subtitle">
+            If you are passionate about students, committed to growth, and excited to be part
+            of a strong school community, we’d love to talk with you about opportunities in
+            Winfield City Schools.
+          </p>
+          <div class="hero-actions">
+            <button class="btn-primary">
+              Apply via Teach in Alabama
+            </button>
+            <button class="btn-ghost">
+              Email Human Resources
+            </button>
+          </div>
+          <div class="cta-meta">
+            Tip: In your application, highlight how your experience aligns with Winfield’s
+            mission and commitment to a Tradition of Excellence.
+          </div>
+        </div>
+        <aside class="contact-card" aria-label="Contact information">
+          <div class="contact-title">Contact &amp; Next Steps</div>
+          <p class="contact-item">
+            <strong>District Office:</strong><br />
+            Winfield City Schools<br />
+            Winfield, Alabama
+          </p>
+          <p class="contact-item">
+            <strong>Phone:</strong> (XXX) XXX-XXXX
+          </p>
+          <p class="contact-item">
+            <strong>Email:</strong> hr@winfield.k12.al.us
+          </p>
+          <p class="contact-item">
+            <strong>Website:</strong> www.winfield.k12.al.us
+          </p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-top">
+      <div class="footer-tagline">
+        Winfield City Schools • Tradition of Excellence in Teaching and Learning
+      </div>
+      <div class="footer-links">
+        <a href="#top">Back to top</a>
+        <a href="#recruitment">Recruitment</a>
+        <a href="#learning">Professional Learning</a>
+        <a href="#benefits">Benefits</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; <span id="year"></span> Winfield City Schools. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    // Set current year in footer
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
